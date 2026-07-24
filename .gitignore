@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+*.spec
+*.pyz
+localpycs/
+backups/
+temp/
+*.log
+*.db
+__pycache__/
+
+# PyInstaller
+*.manifest
+*.exe
+
+# VSCode
+.vscode/

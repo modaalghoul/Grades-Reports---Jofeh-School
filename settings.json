@@ -1,0 +1,12 @@
+{
+    "report": {
+        "top_margin_mm": 39.5,
+        "bottom_margin_mm": 10,
+        "footer_bottom_margin_mm": 5,
+        "footer_left_margin_mm": 20,
+        "company_name_header_report_visible": false
+    },
+    "school": {
+        "principal_name": ""
+    }
+}

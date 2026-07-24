@@ -1,0 +1,374 @@
+/* Variables for Bootstrap colors */
+/* Use these colors:
+Primary: #0d6efd
+Secondary: #6c757d
+Success: #198754
+Danger: #dc3545
+Warning: #ffc107
+Info: #0dcaf0
+Light: #f8f9fa
+Dark: #212529
+*/
+
+/* Softer color palette based on Lilas logo:
+- Soft Red: #FF6B6B (instead of #E31E24)
+- Soft Dark: #2F3337 (instead of #1A1A1A)
+- Soft Gray: #E5E9EC (instead of #D9D9D9)
+- Background: #F8F9FA
+*/
+
+/* Main Window */
+QMainWindow {
+    background-color: #F8F9FA;
+
+}
+
+/* Sidebar Styling */
+QListWidget {
+    background-color: #2F3337;
+    border: none;
+    border-radius: 4px;
+    color: #F8F9FA;
+    padding: 4px;
+}
+
+QListWidget::item {
+    padding: 16px 8px;
+    border-radius: 4px;
+    font-size: 25px;
+    font-weight: bold;
+    min-height: 30px;
+    height: 50px;
+    qproperty-cursor: pointing-hand;
+}
+
+QListWidget::item:selected {
+    background-color: #FF6B6B;
+    color: white;
+}
+
+QListWidget::item:hover {
+    background-color: #454D55;
+}
+
+/* Standard Button Size and Colors */
+QPushButton {
+    background-color: #2F3337;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    min-width: 70px;
+    min-height: 20px;
+    qproperty-cursor: pointing-hand;
+}
+
+QPushButton:hover {
+    background-color: #454D55;
+}
+
+QPushButton:pressed {
+    background-color: #566069;
+}
+
+QPushButton:disabled {
+    background-color: #E5E9EC;
+    color: #99A3AD;
+}
+
+/* Success Button */
+QPushButton[text="حفظ"], 
+QPushButton[text="اضافة"],
+QPushButton[text="حفظ التغييرات"] {
+    background-color: #69B578;
+}
+
+QPushButton[text="حفظ"]:hover,
+QPushButton[text="اضافة"]:hover,
+QPushButton[text="حفظ التغييرات"]:hover {
+    background-color: #5AA067;
+}
+
+/* Danger Button */
+QPushButton[text="حذف"],
+QPushButton[text="الغاء"],
+QPushButton[text="تسجيل الخروج"] {
+    background-color: #FF6B6B;
+}
+
+QPushButton[text="حذف"]:hover,
+QPushButton[text="الغاء"]:hover,
+QPushButton[text="تسجيل الخروج"]:hover {
+    background-color: #FF5252;
+}
+
+/* Tables */
+QTableView {
+    background-color: white;
+    alternate-background-color:rgb(193, 199, 206);
+    border: 1px solidrgb(184, 184, 184);
+    border-radius: 4px;
+    gridline-color: #E5E9EC;
+}
+
+QTableView::item {
+    padding: 4px;
+    height: 24px;
+}
+
+QTableView::item:selected {
+    background-color: #FFE5E5;
+    color: #2F3337;
+}
+
+QHeaderView::section {
+    background-color: #F8F9FA;
+    color: #2F3337;
+    padding: 6px;
+    border: none;
+    border-right: 1px solid #E5E9EC;
+    border-bottom: 1px solid #E5E9EC;
+    font-weight: bold;
+    height: 24px;
+}
+
+/* Input Fields */
+QLineEdit, QTextEdit, QSpinBox, QDoubleSpinBox {
+    padding: 6px;
+    border: 1px solid #E5E9EC;
+    border-radius: 4px;
+    background-color: white;
+    selection-background-color: #FF6B6B;
+    selection-color: white;
+    min-height: 20px;
+}
+
+QLineEdit:focus, QTextEdit:focus {
+    border: 1px solid #FF6B6B;
+}
+
+/* Combo Boxes */
+QComboBox {
+    padding: 6px 24px 6px 6px;
+    border: 1px solid #E5E9EC;
+    border-radius: 4px;
+    background-color: white;
+    min-height: 20px;
+    selection-background-color: #2F3337;
+    selection-color: white;
+}
+
+QComboBox:hover {
+    border: 1px solid #2F3337;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+    background: transparent;
+}
+
+QComboBox::down-arrow {
+    image: url(:/down-arrow.png);
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox:on {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #E5E9EC;
+    border-radius: 4px;
+    background-color: white;
+    selection-background-color: #2F3337;
+    selection-color: white;
+}
+
+/* Date Edit */
+QDateEdit {
+    padding: 6px;
+    border: 1px solid #E5E9EC;
+    border-radius: 4px;
+    background-color: white;
+    min-height: 20px;
+}
+
+/* Labels */
+QLabel {
+    color: #2F3337;
+    font-size: 13px;
+    padding: 4px;
+}
+
+/* Dialog Windows */
+QDialog {
+    background-color: #F8F9FA;
+}
+
+/* Progress Bar */
+QProgressBar {
+    border: 1px solid #E5E9EC;
+    border-radius: 4px;
+    text-align: center;
+    background-color: #F8F9FA;
+    height: 20px;
+}
+
+QProgressBar::chunk {
+    background-color: #FF6B6B;
+    border-radius: 3px;
+}
+
+/* Scroll Bars */
+QScrollBar:vertical {
+    border: none;
+    background-color:rgb(60, 62, 65);
+    width: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: rgb(60, 62, 65);
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: rgb(0, 0, 0);
+}
+
+
+
+/* Status Messages */
+QLabel[class="success"] {
+    color: #69B578;
+}
+
+QLabel[class="error"] {
+    color: #FF6B6B;
+}
+
+QLabel[class="warning"] {
+    color: #FFB347;
+}
+
+QLabel[class="info"] {
+    color: #6C8EAD;
+} 
+
+QDateEdit {
+    background-color: #ffffff;  /* Background color */
+    color: #2F3337;  /* Text color */
+    border: 1px solid #E5E9EC;  /* Border color */
+    border-radius: 4px;  /* Rounded corners */
+    padding: 5px;  /* Padding inside the widget */
+    selection-background-color: #FF6B6B;  /* Soft Red for selected text */
+    selection-color: #FFFFFF;  /* White text for selected text */
+}
+
+QDateEdit::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 20px;  /* Width of the drop-down button */
+    border-left: 1px solid #E5E9EC;  /* Border between the button and the text */
+}
+
+QDateEdit::down-arrow {
+    image: url(:/down-arrow.png);  /* Custom calendar icon (optional) */
+    width: 16px;
+    height: 16px;
+}
+
+
+QCalendarWidget {
+    background-color: #F8F9FA;  /* Background color */
+    color: #2F3337;  /* Text color */
+    border: 1px solid #a22828;  /* Border color */
+}
+
+/* Header (month and year) */
+QCalendarWidget QWidget#qt_calendar_navigationbar {
+    background-color: #2F3337;  /* Soft Red */
+    color: #FFFFFF;  /* White text */
+    padding: 5px;
+}
+
+/* Weekdays (Mon, Tue, etc.) */
+QCalendarWidget QAbstractItemView:enabled {
+    color: #2F3337;  /* Soft Dark */
+    font-weight: bold;
+}
+
+/* Selected date */
+QCalendarWidget QAbstractItemView:enabled:selected {
+    background-color: #952323;  /* Soft Red */
+    color: #FFFFFF;  /* White text */
+    border: 1px solid #2F3337;  /* Add a border */
+}
+
+/* Hovered date */
+QCalendarWidget QAbstractItemView:enabled:hover {
+    background-color: #E5E9EC;  /* Soft Gray */
+    color: #2F3337;  /* Soft Dark */
+}
+
+/* Disabled dates (outside the current month) */
+QCalendarWidget QAbstractItemView:disabled {
+    color: #A0A0A0;  /* Light gray for disabled dates */
+}
+/*////////////////////////////////////////////////////////////
+*/
+
+
+
+/* QCalendarWidget QToolButton {
+    background-color: #FF6B6B;
+    color: white;
+    border-radius: 4px;
+    padding: 5px;
+} */
+
+QCalendarWidget QToolButton:hover {
+    background-color: #FF6B6B;
+}
+
+QCalendarWidget QToolButton#qt_calendar_prevmonth,
+QCalendarWidget QToolButton#qt_calendar_nextmonth {
+    background: transparent;
+    border: 1px solid #E5E9EC;
+    qproperty-icon: url(resources/left-arrow.png); /* Replace with appropriate icon */
+}
+
+QCalendarWidget QToolButton#qt_calendar_nextmonth {
+    qproperty-icon: url(resources/right-arrow.png);
+}
+
+/* QCalendarWidget QSpinBox {
+    background: #E5E9EC;
+    color: #2F3337;
+    border-radius: 4px;
+} */
+
+/* QCalendarWidget QSpinBox::up-button, 
+QCalendarWidget QSpinBox::down-button {
+    qproperty-icon: url(resources/down-arrow.png);
+    background: transparent;
+    border: none;
+} */
+
+/* QCalendarWidget QAbstractItemView {
+    selection-background-color: #FF6B6B;
+    selection-color: white;
+    background-color: #F8F9FA;
+    color: #2F3337;
+    border-radius: 4px;
+}
+
+QCalendarWidget QAbstractItemView:disabled {
+    color: #B0B4B8;
+} */
+
